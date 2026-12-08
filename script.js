@@ -48,36 +48,33 @@ const request = {
 };
 
     try {
-        const response = await fetch(
-           "https://formsubmit.co/ajax/mutangizidesmond@gmail.com",
-            {
-                method: "POST",
-                headers: {
-                    "Content-Type":
-                    "application/json",
-                    "Accept": "application/json"
-                },
-                body: JSON.stringify({
-                    ...request,
-                    _subject: "New BCT Machineries Customer Request"
-                })
-            }
-        );
-        const data = await response.json();
-        if (String(data.success) === "true")
-        {
-            showMessage(
-            "Thank you " + name + "! Your request has been sent.",
-            "orange"
-            );
-            form.reset();
-        } else {
-            showMessage(data.message, "red");
-        }
-    } catch (error) {
-        console.error(error);
-        showMessage("Network error. Please try again.", "red");
+    const body = new URLSearchParams({
+        "form-name": "requests",
+        name: name,
+        phone: phone,
+        email: email,
+        location: location,
+        machine: machine,
+        message: document.getElementById("message").value,
+        date: request.date
+    }).toString();
+
+    const response = await fetch("/", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: body
+    });
+
+    if (response.ok) {
+        showMessage("Thank you " + name + "! Your request has been sent.", "orange");
+        form.reset();
+    } else {
+        showMessage("Could not send. Please try again.", "red");
     }
+} catch (error) {
+    console.error(error);
+    showMessage("Network error. Please try again.", "red");
+}
 });
 
 function showMessage(text, color) {
