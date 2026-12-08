@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo-area">
+      <h1>BULUNGU CREATIVE TECHNOLOGIES.</h1>
+    </div>
+    <nav aria-label="Main Navigation">
+      <ul class="li">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="machines.html">Machines</a></li>
+        <li><a href="about.html">Why Choose Us</a></li>
+        <li><a href="contact.html" class="active">Contact Us</a></li>
+      </ul>
+    </nav>
+
+  <main class="contact-main">
+    <section class="contact-info">
+      <h2>Visit or Call Our Office</h2>
+      <p class="about2">Have a question about pricing, spare parts, or delivery to your district? Reach out directly:</p>
+      <ul class="contact-list">
+        <li><strong>Location:</strong> Seguku, 6km from kampala(Near Roofings Campany Limited)</li>
+        <li><strong>Phone / Call:</strong> +256 753496773</li>
+        <li><strong>Email:</strong> desmond.mutangizi@stud.umu.ac.ug</li>
+        <li><strong>Working Hours:</strong> Open Everyday.</li>
+      </ul>
+    </section>
+
+    <section id="quote">
+            <h2>Book a machine now:</h2>
+        <form id="requestForm">
+            <label>Full Name </label>
+            <input type="text" id="name" placeholder="Your full name">
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone" placeholder="e.g. 0702283947">
+
+            <label>Email Address</label>
+            <input type="email" id="email" placeholder="example@gmail.com">
+
+            <label>Location</label>
+            <input type="text" id="location" placeholder="e.g. Wakiso">
+
+            <label>Machine Interested In</label>
+            <select id="machine">
+                <option value="">-- Select machine --</option>
+                <option value="Oil Saving Stove">Oil Saving Stove</option>
+                <option value="Briquette Machine">Briquette Making Machine</option>
+                <option value="Groundnut Sheller">Groundnut Sheller</option>
+                <option value="Maize Sheller">Maize Sheller</option>
+                <option value="Other">Other machine</option>
+            </select>
+
+            <label>Message (optional)</label>
+            <textarea id="message" rows="4" placeholder="Tell us more..."></textarea>
+
+            <button type="submit">Send Request</button>
+        </form>
+
+        <p id="formMessage"></p>
+    </section>
+    <script src="script.js"></script>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 BCT Machinery. All Rights Reserved.</p>
+    <p><strong>Developed by:</strong> [MUTANGIZI DESMOND DENIS] | <strong>Reg No:</strong> [2026-B291-12461]</p>
+  </footer>
+</body>                                                                                             
+</html>
