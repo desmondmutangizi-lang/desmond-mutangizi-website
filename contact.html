@@ -36,21 +36,21 @@
             <h2>Book a machine now:</h2>
         <form id="requestForm" name="requests" method="POST" data-netlify="true">
           <input type="hidden" name="form-name" value="requests">
-          
+
             <label>Full Name </label>
-            <input type="text" id="name" placeholder="Your full name">
+            <input type="text" id="name" name="name" placeholder="Your full name">
 
             <label>Phone Number</label>
-            <input type="tel" id="phone" placeholder="e.g. 0702283947">
+            <input type="tel" id="phone" name="phone" placeholder="e.g. 0702283947">
 
             <label>Email Address</label>
-            <input type="email" id="email" placeholder="example@gmail.com">
+            <input type="email" id="email" name="email" placeholder="example@gmail.com">
 
             <label>Location</label>
-            <input type="text" id="location" placeholder="e.g. Wakiso">
+            <input type="text" id="location" name="location" placeholder="e.g. Wakiso">
 
             <label>Machine Interested In</label>
-            <select id="machine">
+            <select id="machine" name="machine">
                 <option value="">-- Select machine --</option>
                 <option value="Oil Saving Stove">Oil Saving Stove</option>
                 <option value="Briquette Machine">Briquette Making Machine</option>
