@@ -49,7 +49,7 @@ const request = {
 
     try {
         const response = await fetch(
-           "https://formsubmit.co/ajax/desmond.mutangizi@stud.umu.ac.ug",
+           "https://formsubmit.co/ajax/mutangizidesmond@gmail.com",
             {
                 method: "POST",
                 headers: {
